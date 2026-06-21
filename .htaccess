@@ -1,0 +1,5 @@
+# SkillTrack Portfolio System
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^portfolio/([0-9]+)$ view_portfolio.php?user_id=$1 [L,QSA]

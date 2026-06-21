@@ -1,0 +1,1 @@
+<?php require_once "config/db.php"; $user_id=$_GET["user_id"]??null; if(!$user_id) die("No user specified"); $user=getUserById($user_id); if(!$user || $user["portfolio_visibility"]!="public") die("Portfolio not public"); header("Location: view_portfolio.php?user_id=$user_id"); ?>
